@@ -1,0 +1,29 @@
+[
+  {
+    "asset": "vladivostok",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladivostok_(62954467).jpeg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Vladivostok_%2862954467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "\nAnton Savenkov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized and converted to WebP/AVIF. Display crop and CSS colour treatment."
+  },
+  {
+    "asset": "coast",
+    "source": "https://commons.wikimedia.org/wiki/File:20220812_Tobizin_cape_Russky_Island.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/20220812_Tobizin_cape_Russky_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "travelling_eidolon",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP/AVIF. Display crop and CSS colour treatment."
+  },
+  {
+    "asset": "city",
+    "source": "https://commons.wikimedia.org/wiki/File:Vladivostok_Zolotoy_Rog_Bay_P8050527_2200.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Vladivostok_Zolotoy_Rog_Bay_P8050527_2200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP/AVIF. Display crop and CSS colour treatment."
+  }
+]

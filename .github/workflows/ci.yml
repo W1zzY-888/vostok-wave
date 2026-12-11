@@ -1,0 +1,39 @@
+name: Verify VOSTOK WAVE
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: vostok
+          POSTGRES_PASSWORD: ci_only_password
+          POSTGRES_DB: vostok
+        ports: ['5432:5432']
+        options: --health-cmd 'pg_isready -U vostok' --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://vostok:ci_only_password@localhost:5432/vostok
+      SESSION_SECRET: ci-only-session-secret-never-use-in-production-12345
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+      ADMIN_EMAILS: founder1@example.test,founder2@example.test,founder3@example.test,founder4@example.test
+      ADMIN_INITIAL_PASSWORD: ci-only-password-for-test-users
+      LEAD_COLLECTION_ENABLED: 'true'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx prisma generate && npm run db:migrate && npm run db:seed
+      - run: npm run typecheck && npm run lint && npm run build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: interface-and-tests
+          path: |
+            test-results/
+            playwright-report/

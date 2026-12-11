@@ -1,0 +1,317 @@
+[
+  {
+    "id": "city-break",
+    "name": "CITY BREAK",
+    "duration": "3 / 2",
+    "title": {
+      "ru": "Город, мосты и свобода",
+      "en": "City, bridges and freedom",
+      "zh": "城市、大桥与自在时光"
+    },
+    "season": {
+      "ru": "Круглый год",
+      "en": "Year-round",
+      "zh": "全年"
+    },
+    "format": {
+      "ru": "Городской",
+      "en": "City escape",
+      "zh": "城市探索"
+    },
+    "days": {
+      "ru": [
+        "Исторический центр и Золотой мост",
+        "Остров Русский и видовые площадки",
+        "Гастрономический Владивосток"
+      ],
+      "en": [
+        "Historic centre and Golden Bridge",
+        "Russky Island and viewpoints",
+        "A taste of Vladivostok"
+      ],
+      "zh": ["历史城区与金角湾大桥", "俄罗斯岛与观景台", "海参崴美食探索"]
+    },
+    "image": "/images/city.webp",
+    "published": true
+  },
+  {
+    "id": "after-dark",
+    "name": "AFTER DARK",
+    "duration": "4 / 3",
+    "title": {
+      "ru": "Когда город меняет ритм",
+      "en": "When the city changes rhythm",
+      "zh": "感受城市的另一种节奏"
+    },
+    "season": {
+      "ru": "Круглый год · 18+",
+      "en": "Year-round · 18+",
+      "zh": "全年 · 18岁以上"
+    },
+    "format": {
+      "ru": "Ночная жизнь",
+      "en": "Nightlife",
+      "zh": "城市夜生活"
+    },
+    "days": {
+      "ru": [
+        "Знакомство с вечерним городом",
+        "Бары и гастрономические рестораны",
+        "Клубы и события по подтверждённой афише",
+        "Неспешное утро и трансфер"
+      ],
+      "en": [
+        "Meet the city after sunset",
+        "Bars and dining",
+        "Clubs and confirmed events",
+        "A slow morning and transfer"
+      ],
+      "zh": [
+        "初识夜色中的城市",
+        "酒吧与特色餐厅",
+        "夜店与已确认活动",
+        "悠闲早晨与接送"
+      ]
+    },
+    "image": "/images/vladivostok.webp",
+    "published": true
+  },
+  {
+    "id": "wild-east",
+    "name": "WILD EAST",
+    "duration": "5–7",
+    "title": {
+      "ru": "Там, где начинается океан",
+      "en": "Where the ocean begins",
+      "zh": "在大海开始的地方"
+    },
+    "season": {
+      "ru": "Май — октябрь · по погоде",
+      "en": "May–October · weather dependent",
+      "zh": "5月至10月 · 视天气而定"
+    },
+    "format": {
+      "ru": "Природа и море",
+      "en": "Nature & ocean",
+      "zh": "自然与海洋"
+    },
+    "days": {
+      "ru": [
+        "Остров Русский",
+        "Мыс Тобизина",
+        "Бухты и дикие пляжи",
+        "Морская прогулка по погоде",
+        "Баня и загородный отдых"
+      ],
+      "en": [
+        "Russky Island",
+        "Cape Tobizina",
+        "Coves and wild beaches",
+        "Boat trip, weather permitting",
+        "Banya and a countryside retreat"
+      ],
+      "zh": [
+        "俄罗斯岛",
+        "托比津海角",
+        "海湾与原生态海滩",
+        "视天气安排出海",
+        "俄式桑拿与郊外休闲"
+      ]
+    },
+    "image": "/images/coast.webp",
+    "published": true
+  },
+  {
+    "id": "taste-of-east",
+    "name": "TASTE OF EAST",
+    "duration": "3 / 2",
+    "title": {
+      "ru": "Вкус, который остаётся",
+      "en": "A taste that stays with you",
+      "zh": "值得回味的远东滋味"
+    },
+    "season": {
+      "ru": "Круглый год",
+      "en": "Year-round",
+      "zh": "全年"
+    },
+    "format": {
+      "ru": "Гастрономия",
+      "en": "Gastronomy",
+      "zh": "美食之旅"
+    },
+    "days": {
+      "ru": [
+        "Знакомство с дальневосточной кухней",
+        "Морепродукты и рестораны с видом",
+        "Авторский дегустационный ужин"
+      ],
+      "en": [
+        "Discover Far Eastern cuisine",
+        "Seafood and restaurants with a view",
+        "A chef’s tasting dinner"
+      ],
+      "zh": ["初识远东风味", "海鲜与海景餐厅", "主厨品鉴晚餐"]
+    },
+    "image": "/images/city.webp",
+    "published": true
+  },
+  {
+    "id": "vostok-private",
+    "name": "VOSTOK PRIVATE",
+    "duration": "∞",
+    "title": {
+      "ru": "Восток только для вас",
+      "en": "The East, just for you",
+      "zh": "只属于你的远东"
+    },
+    "season": {
+      "ru": "По согласованию",
+      "en": "Tailored to your dates",
+      "zh": "按需求安排"
+    },
+    "format": {
+      "ru": "Индивидуальный",
+      "en": "Private",
+      "zh": "私人定制"
+    },
+    "days": {
+      "ru": [
+        "Персональная встреча и заселение",
+        "Индивидуальный маршрут и консьерж",
+        "Частная морская прогулка по погоде"
+      ],
+      "en": [
+        "Personal welcome and check-in",
+        "Your route and private concierge",
+        "Private sailing, weather permitting"
+      ],
+      "zh": ["专属接待与入住", "个性化路线与礼宾服务", "视天气安排私人出海"]
+    },
+    "image": "/images/coast.webp",
+    "published": true
+  },
+  {
+    "id": "two-on-the-east",
+    "name": "TWO ON THE EAST",
+    "duration": "3–5",
+    "title": {
+      "ru": "Самое важное — рядом",
+      "en": "The best things are shared",
+      "zh": "与重要的人，共享美好"
+    },
+    "season": {
+      "ru": "Круглый год",
+      "en": "Year-round",
+      "zh": "全年"
+    },
+    "format": {
+      "ru": "Для двоих",
+      "en": "For two",
+      "zh": "双人浪漫之旅"
+    },
+    "days": {
+      "ru": [
+        "Заселение с видом на море",
+        "СПА и романтический ужин",
+        "Закат и фотосессия"
+      ],
+      "en": [
+        "Check in with a sea view",
+        "Spa and a romantic dinner",
+        "Sunset and a photo session"
+      ],
+      "zh": ["入住海景住宿", "水疗与浪漫晚餐", "落日与旅拍"]
+    },
+    "image": "/images/coast.webp",
+    "published": true
+  },
+  {
+    "id": "family-discovery",
+    "name": "FAMILY DISCOVERY",
+    "duration": "4–5",
+    "title": {
+      "ru": "Большие открытия для всех",
+      "en": "Big discoveries for everyone",
+      "zh": "全家共享的新发现"
+    },
+    "season": {
+      "ru": "Круглый год",
+      "en": "Year-round",
+      "zh": "全年"
+    },
+    "format": {
+      "ru": "Семейный",
+      "en": "Family",
+      "zh": "家庭旅行"
+    },
+    "days": {
+      "ru": [
+        "Знакомство с городом",
+        "Приморский океанариум",
+        "Сафари-парк",
+        "Природа в семейном ритме"
+      ],
+      "en": [
+        "Meet Vladivostok",
+        "Primorsky Aquarium",
+        "Safari Park",
+        "Nature at your family’s pace"
+      ],
+      "zh": ["初识海参崴", "滨海水族馆", "野生动物园", "适合全家的自然探索"]
+    },
+    "image": "/images/coast.webp",
+    "published": true
+  },
+  {
+    "id": "vostok-max",
+    "name": "VOSTOK MAX",
+    "duration": "7",
+    "title": {
+      "ru": "Весь Восток. Без компромиссов.",
+      "en": "The full East experience",
+      "zh": "尽享远东的丰富精彩"
+    },
+    "season": {
+      "ru": "По сезону",
+      "en": "Season dependent",
+      "zh": "根据季节安排"
+    },
+    "format": {
+      "ru": "Открытия",
+      "en": "Discovery",
+      "zh": "深度探索"
+    },
+    "days": {
+      "ru": [
+        "Исторический центр",
+        "Остров Русский",
+        "Мыс Тобизина",
+        "Гастрономический день",
+        "Морская прогулка по погоде",
+        "Городские события и отдых",
+        "Любимые места и возвращение"
+      ],
+      "en": [
+        "Historic centre",
+        "Russky Island",
+        "Cape Tobizina",
+        "A day of flavour",
+        "Sailing, weather permitting",
+        "City events and leisure",
+        "Favourite places and departure"
+      ],
+      "zh": [
+        "历史城区",
+        "俄罗斯岛",
+        "托比津海角",
+        "美食探索日",
+        "视天气安排出海",
+        "城市活动与休闲",
+        "重温喜欢的地方并返程"
+      ]
+    },
+    "image": "/images/coast.webp",
+    "published": true
+  }
+]

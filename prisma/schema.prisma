@@ -1,0 +1,71 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "postgresql"
+ url = env("DATABASE_URL")
+}
+model User {
+ id String @id @default(cuid())
+ email String @unique
+ password String
+ role String @default("founder")
+ createdAt DateTime @default(now())
+}
+model Lead {
+ id Int @id @default(autoincrement())
+ name String
+ country String
+ city String
+ contact String
+ messenger String @default("")
+ tour String
+ travelers Int
+ startDate String
+ endDate String
+ budget String
+ currency String
+ interests String[]
+ comfort String
+ format String
+ language String
+ comment String
+ source String
+ utm Json
+ status String @default("new")
+ assignedTo String @default("")
+ notes Json @default("[]")
+ createdAt DateTime @default(now())
+}
+model Content {
+ id String @id
+ kind String
+ data Json
+ published Boolean @default(false)
+ updatedAt DateTime @updatedAt
+}
+model Audit {
+ id Int @id @default(autoincrement())
+ actor String
+ action String
+ target String
+ createdAt DateTime @default(now())
+}
+model RateLimit {
+ key String @id
+ count Int @default(1)
+ expiresAt DateTime
+}
+model Notification {
+ id Int @id @default(autoincrement())
+ leadId Int
+ sent Boolean @default(false)
+ attempts Int @default(0)
+ createdAt DateTime @default(now())
+}
+model Metric {
+ id String @id
+ path String
+ date String
+ views Int @default(1)
+}
